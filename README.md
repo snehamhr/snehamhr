@@ -141,9 +141,3 @@ I'm always interested in collaborating with developers, engineers, and teams wor
 
 I believe the best engineering growth comes from building, experimenting, sharing ideas, and solving challenging problems together.
 If you're working on something interesting in, I'd be happy to connect, exchange ideas, and explore opportunities to collaborate.
-
-📧 **Email:** [snehamaheria@gmail.com](mailto:snehamaheria@gmail.com)
-
-💼 **LinkedIn:** [Sneha Maheria](https://www.linkedin.com/in/sneha-maheria-72a0712b3/)
-
-💻 **GitHub:** [github.com/snehamhr](https://github.com/snehamhr)
